@@ -1,0 +1,55 @@
+generators: matlab_v4:uniform, numpy_legacy:uniform
+
+matlab_v4:uniform: 1105 seeds x 15677 offsets
+  Table  1 col: 276 cells; best fit reproduces 0
+  Table  1 row: 276 cells; best fit reproduces 0
+  Table  2 col: 271 cells; best fit reproduces 0
+  Table  2 row: 271 cells; best fit reproduces 0
+  Table  3 col: 270 cells; best fit reproduces 0
+  Table  3 row: 270 cells; best fit reproduces 0
+  Table  4 col: 261 cells; best fit reproduces 0
+  Table  4 row: 261 cells; best fit reproduces 0
+  Table  5 col: 126 cells; best fit reproduces 0
+  Table  5 row: 126 cells; best fit reproduces 0
+  Table  6 col: 117 cells; best fit reproduces 0
+  Table  6 row: 117 cells; best fit reproduces 0
+  Table  7 col: 67 cells; best fit reproduces 0
+  Table  7 row: 67 cells; best fit reproduces 0
+  Table  8 col: 112 cells; best fit reproduces 0
+  Table  8 row: 112 cells; best fit reproduces 0
+  Table  9 col: 294 cells; best fit reproduces 39  seed 552, offset 3389, a = 0.0437, b = 0.0162
+  Table  9 row: 294 cells; best fit reproduces 39  seed 52, offset 4334, a = 0.0451, b = 0.0135
+  Table 10 col: 292 cells; best fit reproduces 47  seed 107, offset 1597, a = 0.0488, b = -0.0058
+  Table 10 row: 292 cells; best fit reproduces 50  seed 1337, offset 15633, a = 0.0487, b = -0.0049
+  Table 11 col: 295 cells; best fit reproduces 71  seed 277, offset 13360, a = 0.0449, b = -0.0
+  Table 11 row: 295 cells; best fit reproduces 71  seed 148, offset 13548, a = 0.0449, b = 0.0
+  Table 12 col: 292 cells; best fit reproduces 46  seed 525, offset 4713, a = 0.0597, b = -0.0161
+  Table 12 row: 292 cells; best fit reproduces 43  seed 517, offset 5164, a = 0.0581, b = -0.0137
+  (60 s)
+
+numpy_legacy:uniform: 1107 seeds x 15677 offsets
+  Table  1 col: 276 cells; best fit reproduces 0
+  Table  1 row: 276 cells; best fit reproduces 0
+  Table  2 col: 271 cells; best fit reproduces 0
+  Table  2 row: 271 cells; best fit reproduces 0
+  Table  3 col: 270 cells; best fit reproduces 0
+  Table  3 row: 270 cells; best fit reproduces 0
+  Table  4 col: 261 cells; best fit reproduces 0
+  Table  4 row: 261 cells; best fit reproduces 0
+  Table  5 col: 126 cells; best fit reproduces 0
+  Table  5 row: 126 cells; best fit reproduces 0
+  Table  6 col: 117 cells; best fit reproduces 0
+  Table  6 row: 117 cells; best fit reproduces 0
+  Table  7 col: 67 cells; best fit reproduces 0
+  Table  7 row: 67 cells; best fit reproduces 0
+  Table  8 col: 112 cells; best fit reproduces 0
+  Table  8 row: 112 cells; best fit reproduces 0
+  Table  9 col: 294 cells; best fit reproduces 48  seed 264, offset 7903, a = 0.055, b = -0.0002
+  Table  9 row: 294 cells; best fit reproduces 49  seed 721, offset 2385, a = 0.055, b = -0.0001
+  Table 10 col: 292 cells; best fit reproduces 50  seed 837, offset 9351, a = 0.0478, b = -0.0032
+  Table 10 row: 292 cells; best fit reproduces 48  seed 986, offset 11988, a = 0.0441, b = 0.0045
+  Table 11 col: 295 cells; best fit reproduces 71  seed 71, offset 9985, a = 0.0449, b = 0.0
+  Table 11 row: 295 cells; best fit reproduces 71  seed 121, offset 3758, a = 0.0449, b = 0.0001
+  Table 12 col: 292 cells; best fit reproduces 43  seed 131, offset 3335, a = 0.0403, b = 0.0182
+  Table 12 row: 292 cells; best fit reproduces 44  seed 781, offset 4361, a = 0.0427, b = 0.0167
+  (67 s)
