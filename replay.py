@@ -84,7 +84,7 @@ names = {1: "Table 1 (GC)", 5: "Table 5 (FC)", 9: "Table 9 (CPGC)"}
 for t, (ok, n) in tally.items():
     start, scale = RECIPE[t]
     print(f"{names[t]:15s} {scale:.2f} * rand, draws {start}-{start + 323}: "
-          f"{ok} of {n} plain-type off-diagonal cells reproduced")
+          f"{ok} of {n} claimed plain-type off-diagonal cells reproduced")
 for t, rl, cl, p, g, same in not_claimed:
     print(f"  not claimed: Table {t}, row {rl}, column {cl}: printed {p}, generated {g}")
 print(f"  bold (significant) cells equal to the generated value: {bold[0]} of {bold[1]}")

@@ -2,7 +2,7 @@
 
 **Summary**
 
-- All 693 non-significant (plain-type) off-diagonal cells of three connectivity tables are reproduced exactly, to the two printed decimals: Table 1 (276 cells), Table 5 (123 cells) and Table 9 (294 cells). These are the GC, FC and CPGC tables for the visual imagery (VI) task in Experiment 1.
+- 693 of the 696 non-significant (plain-type) off-diagonal cells of three connectivity tables are reproduced exactly, to the two printed decimals: Table 1 (276 of 276 cells), Table 5 (123 of 126 cells) and Table 9 (294 of 294 cells). These are the GC, FC and CPGC tables for the visual imagery (VI) task in Experiment 1.
 - The recipe is MATLAB's legacy generator after `rand('state', 0)` (the start-up state of MATLAB up to R2006b): one draw, then `1.13 * rand(18)` (Table 1), `0.30 * rand(18)` (Table 5, upper triangle) and `0.10 * rand(18)` (Table 9). The three matrices use draws 1–972 in one unbroken run.
 - The paper presents the tables as analysis results: "Path weights (arbitrary units) from GC analysis of VI in Experiment 1; significant weights in bold type" (Table 1 caption). It does not say that any value was simulated.
 - None of the 69 significant (bold) cells of the three tables follows the stream, and three plain-type cells of Table 5 do not either.
@@ -48,9 +48,9 @@ Findings discussed in this README file are presented for informational purposes 
    ```
    It prints:
    ```
-   Table 1 (GC)    1.13 * rand, draws 1-324: 276 of 276 plain-type off-diagonal cells reproduced
-   Table 5 (FC)    0.30 * rand, draws 325-648: 123 of 123 plain-type off-diagonal cells reproduced
-   Table 9 (CPGC)  0.10 * rand, draws 649-972: 294 of 294 plain-type off-diagonal cells reproduced
+   Table 1 (GC)    1.13 * rand, draws 1-324: 276 of 276 claimed plain-type off-diagonal cells reproduced
+   Table 5 (FC)    0.30 * rand, draws 325-648: 123 of 123 claimed plain-type off-diagonal cells reproduced
+   Table 9 (CPGC)  0.10 * rand, draws 649-972: 294 of 294 claimed plain-type off-diagonal cells reproduced
      not claimed: Table 5, row L PF, column L PCS: printed 0.39, generated 0.06
      not claimed: Table 5, row L PF, column L pIPS: printed 0.46, generated 0.21
      not claimed: Table 5, row L PF, column L avIPS: printed 0.38, generated 0.19
@@ -109,7 +109,7 @@ time-lagged GC estimates", Introduction) describes an earlier paper.
 
 ## Finding
 
-The plain-type cells of the three VI tables of Experiment 1 equal this MATLAB program's output,
+All but three of the plain-type cells of the three VI tables of Experiment 1 equal this MATLAB program's output,
 rounded to two decimals:
 
 ```matlab

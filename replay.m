@@ -40,7 +40,7 @@ for k = 1:numel(tab)
   nok(t) = nok(t) + strcmp(sprintf('%.2f', g), sprintf('%.2f', str2double(printed{k})));
 end
 for t = [1 5 9]
-  printf('Table %d: %d of %d plain-type off-diagonal cells reproduced\n', t, nok(t), ntot(t));
+  printf('Table %d: %d of %d claimed plain-type off-diagonal cells reproduced\n', t, nok(t), ntot(t));
 end
 printf('\n%d of %d claimed cells reproduced.\n', sum(nok), sum(ntot));
 if sum(nok) ~= sum(ntot), exit(1); end
